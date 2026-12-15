@@ -1,0 +1,131 @@
+name: D365 Playwright Tests
+
+# This suite logs into a live D365 sandbox and creates real data (sales orders,
+# counting journals, POs), so it runs on demand and once per weekday night,
+# never on every push/PR.
+on:
+  workflow_dispatch:
+    inputs:
+      grep:
+        description: 'Only run tests matching this title/file pattern (optional, passed to --grep)'
+        required: false
+        default: ''
+      project:
+        description: 'Playwright project (browser) to run'
+        type: choice
+        options:
+          - Google Chrome
+          - chromium
+        default: Google Chrome
+  schedule:
+    # 00:00 UTC = 02:00 SAST, Monday to Friday
+    - cron: '0 0 * * 1-5'
+
+# Never run two suites against the same sandbox at once: they would fight over
+# the same warehouses / test data. A new run waits for the current one.
+concurrency:
+  group: d365-sandbox
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Run D365 suite
+    timeout-minutes: 180   # 5 specs x up to 10 min each x up to 3 retries, 1 worker
+    runs-on: ubuntu-latest
+    env:
+      CI: true
+      BASE_URL:         ${{ secrets.BASE_URL }}
+      D365_USERNAME:    ${{ secrets.D365_USERNAME }}
+      D365_PASSWORD:    ${{ secrets.D365_PASSWORD }}
+      DEFAULT_COMPANY:  ${{ secrets.DEFAULT_COMPANY }}
+      # Shown as the "env" chip in the reporting-labs header (reporting-labs.config.ts)
+      TEST_ENV: d365-sandbox
+      # ANTHROPIC_API_KEY intentionally not set: AI self-healing (BasePage.safeClick)
+      # no-ops without it, so a broken primary selector fails loudly instead of being
+      # silently patched over by an LLM guess, and CI runs stay free of per-run API spend.
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # chromium: used by global-setup.js (chromium.launch() for the AAD login)
+      # chrome:   used by the "Google Chrome" test project
+      - name: Install browsers
+        run: npx playwright install --with-deps chromium chrome
+
+      # Restore state that must survive between runs:
+      #  - reporting-labs.history.json  -> trend chart + flaky-test detection
+      #  - test-data/.warehouse-state.json -> counting-journal warehouse rotation
+      - name: Restore run history
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            reporting-labs.history.json
+            test-data/.warehouse-state.json
+          key: d365-history-${{ github.run_id }}
+          restore-keys: d365-history-
+
+      - name: Run Playwright tests
+        run: npx playwright test --project="${PROJECT}" ${GREP:+--grep "$GREP"}
+        env:
+          PROJECT: ${{ inputs.project || 'Google Chrome' }}
+          GREP: ${{ inputs.grep }}
+
+      - name: Save run history
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            reporting-labs.history.json
+            test-data/.warehouse-state.json
+          key: d365-history-${{ github.run_id }}
+
+      - name: Upload reporting-labs report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: reporting-labs-report
+          path: reporting-labs/
+          retention-days: 30
+
+      - name: Upload traces/screenshots/videos (failures only)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: test-results/
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Package report for GitHub Pages
+        if: ${{ !cancelled() && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: reporting-labs/
+
+  publish-report:
+    name: Publish report to GitHub Pages
+    needs: test
+    # Publish even when tests fail (that's when the report matters most),
+    # but only from the default branch.
+    if: ${{ !cancelled() && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

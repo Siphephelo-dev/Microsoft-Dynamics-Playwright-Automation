@@ -1,0 +1,12 @@
+{
+    "customer": "US-001",
+    "site": "MA",
+    "warehouse": "NA100WHM1",
+    "customerPO": "CUST-PO-001",
+    "deliveryDate": "12/31/2026",
+    "line": {
+        "item": "D0001",
+        "quantity": 1,
+        "unitPrice": 100.00
+    }
+}

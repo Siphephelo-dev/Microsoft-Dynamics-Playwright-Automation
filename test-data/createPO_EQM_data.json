@@ -1,0 +1,21 @@
+{
+    "vendor": "3000002",
+    "division": "RI",
+    "orderClass": "EQM_CAT",
+    "site": "MA",
+    "Division": "RI",
+    "warehouse": "NA100WHM1",
+    "configCode": "285",
+    "dimensions": {
+        "costCenter": "0059HELM"
+    },
+    "productReceipt": {
+        "number": "RCT011",
+        "date": "T"
+    },
+    "invoice": {
+        "number": "INV011",
+        "description": "EQM Purchase Order Invoice",
+        "date": "T"
+    }
+}

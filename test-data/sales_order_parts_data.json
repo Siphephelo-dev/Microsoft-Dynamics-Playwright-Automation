@@ -1,0 +1,19 @@
+{
+    "_comment": "PARTS Sales Order end-to-end test data (Reservation, Item Availability, Price Tracking, Backorder).",
+
+    "customer":        "300019",
+    "equipment":       "330000234",
+    "orderClass":      "PARTS",
+    "orderReason":     "MACHINE STANDING URGENT(Special)",
+    "orderPriority":   "URGENT",
+    "needByDaysAhead": 5,
+
+    "lines": [
+        { "_comment": "Elbow",     "item": "0016301", "quantity": 10 },
+        { "_comment": "Connector", "item": "0016449", "quantity": 5  }
+    ],
+
+    "backorderReview": {
+        "expectedProfile": "4000"
+    }
+}

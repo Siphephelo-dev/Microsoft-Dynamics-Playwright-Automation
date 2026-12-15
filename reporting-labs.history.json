@@ -1,0 +1,874 @@
+[
+ {
+  "time": 1791203143960,
+  "duration": 135451.679,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "p",
+    115778
+   ]
+  }
+ },
+ {
+  "time": 1791203439385,
+  "duration": 289108.82700000005,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/createPO_EQM.spec.js::AP — EQM Purchase Order full lifecycle — ALM-002 › Create PO, post receipt and submit invoice to workflow": [
+    "p",
+    263920
+   ]
+  }
+ },
+ {
+  "time": 1791203780535,
+  "duration": 500046.558,
+  "passed": 2,
+  "failed": 1,
+  "flaky": 1,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "Google Chrome::tests/all_sales_orders_page.spec.ts::All Sales Orders page loads and New button is visible": [
+    "p",
+    58982
+   ],
+   "Google Chrome::tests/counting-journal.spec.js::Counting Journal › Create journal, generate lines, enter counts, submit via workflow": [
+    "f",
+    203193
+   ],
+   "Google Chrome::tests/createPO_EQM.spec.js::AP — EQM Purchase Order full lifecycle — ALM-002 › Create PO, post receipt and submit invoice to workflow": [
+    "p",
+    297593
+   ],
+   "Google Chrome::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "k",
+    162483
+   ]
+  }
+ },
+ {
+  "time": 1791221892099,
+  "duration": 272486.103,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/createPO_EQM.spec.js::AP — EQM Purchase Order full lifecycle — ALM-002 › Create PO, post receipt and submit invoice to workflow": [
+    "p",
+    266549
+   ]
+  }
+ },
+ {
+  "time": 1791222238732,
+  "duration": 30867.445999999996,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/all_sales_orders_page.spec.ts::All Sales Orders page loads and New button is visible": [
+    "p",
+    24801
+   ]
+  }
+ },
+ {
+  "time": 1791222316644,
+  "duration": 228317.18499999982,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/counting-journal.spec.js::Counting Journal › Create journal, generate lines, enter counts, submit via workflow": [
+    "f",
+    223183
+   ]
+  }
+ },
+ {
+  "time": 1791222667039,
+  "duration": 216476.587,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/counting-journal.spec.js::Counting Journal › Create journal, generate lines, enter counts, submit via workflow": [
+    "s",
+    194183
+   ]
+  }
+ },
+ {
+  "time": 1791222923701,
+  "duration": 152390.77399999998,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "f",
+    136756
+   ]
+  }
+ },
+ {
+  "time": 1791223627649,
+  "duration": 158510.4879999999,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "f",
+    140305
+   ]
+  }
+ },
+ {
+  "time": 1791223978097,
+  "duration": 80542.29000000001,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "s",
+    49874
+   ]
+  }
+ },
+ {
+  "time": 1791277168650,
+  "duration": 574563.354,
+  "passed": 1,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "Google Chrome::tests/all_sales_orders_page.spec.ts::All Sales Orders page loads and New button is visible": [
+    "p",
+    36233
+   ],
+   "Google Chrome::tests/counting-journal.spec.js::Counting Journal › Create journal, generate lines, enter counts, submit via workflow": [
+    "f",
+    234482
+   ],
+   "Google Chrome::tests/createPO_EQM.spec.js::AP — EQM Purchase Order full lifecycle — ALM-002 › Create PO, post receipt and submit invoice to workflow": [
+    "f",
+    200947
+   ],
+   "Google Chrome::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "f",
+    237809
+   ]
+  }
+ },
+ {
+  "time": 1791277762261,
+  "duration": 265609.912,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/createPO_EQM.spec.js::AP — EQM Purchase Order full lifecycle — ALM-002 › Create PO, post receipt and submit invoice to workflow": [
+    "p",
+    244259
+   ]
+  }
+ },
+ {
+  "time": 1792686424872,
+  "duration": 145604.965,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/sales-order.spec.ts::Sales Order: PARTS order end-to-end (Reservation, Item Availability, Price Tracking, Backorder) › Create PARTS SO → two lines → inventory checks → backorder review → approve → express pick": [
+    "s",
+    69851
+   ]
+  }
+ },
+ {
+  "time": 1794831303902,
+  "duration": 43501.96,
+  "passed": 2,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured": [
+    "p",
+    18435
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured": [
+    "p",
+    21824
+   ]
+  }
+ },
+ {
+  "time": 1794832000583,
+  "duration": 46218.966,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured": [
+    "p",
+    20729
+   ]
+  }
+ },
+ {
+  "time": 1794832166918,
+  "duration": 21745.425999999978,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured": [
+    "p",
+    17475
+   ]
+  }
+ },
+ {
+  "time": 1794832302243,
+  "duration": 287884.012,
+  "passed": 18,
+  "failed": 2,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 20,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured": [
+    "p",
+    105729
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #2": [
+    "f",
+    98501
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #3": [
+    "p",
+    112245
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #4": [
+    "p",
+    103111
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #5": [
+    "p",
+    113083
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #6": [
+    "p",
+    107309
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #7": [
+    "p",
+    92096
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #8": [
+    "p",
+    93047
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #9": [
+    "f",
+    107368
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #10": [
+    "p",
+    113334
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #11": [
+    "p",
+    53739
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #12": [
+    "p",
+    28817
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #13": [
+    "p",
+    29176
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #14": [
+    "p",
+    25224
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #15": [
+    "p",
+    83066
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #16": [
+    "p",
+    26453
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #17": [
+    "p",
+    28891
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #18": [
+    "p",
+    64096
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #19": [
+    "p",
+    39247
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::Verify Input VAT code is configured #20": [
+    "p",
+    30355
+   ]
+  }
+ },
+ {
+  "time": 1794833123647,
+  "duration": 84235.238,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    45084
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    28075
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    32226
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    59660
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    23139
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    41160
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    36612
+   ]
+  }
+ },
+ {
+  "time": 1794833581321,
+  "duration": 76451.50899999999,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    32042
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    48378
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    25978
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    26721
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    37226
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    23044
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    21343
+   ]
+  }
+ },
+ {
+  "time": 1794833691322,
+  "duration": 224996.307,
+  "passed": 2,
+  "failed": 5,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "f",
+    64346
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "f",
+    63964
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "f",
+    113067
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "f",
+    63931
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "f",
+    169638
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    23586
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    26424
+   ]
+  }
+ },
+ {
+  "time": 1794833843569,
+  "duration": 85594.857,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    26885
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    41818
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    45534
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    23318
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    31114
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    22150
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    26439
+   ]
+  }
+ },
+ {
+  "time": 1794833940858,
+  "duration": 4440268.187,
+  "passed": 6,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    24054
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    55194
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    56659
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    36119
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "f",
+    4353471
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    30188
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    24463
+   ]
+  }
+ },
+ {
+  "time": 1794838451099,
+  "duration": 4603324.955999999,
+  "passed": 4,
+  "failed": 3,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "f",
+    86258
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "f",
+    90934
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    95668
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "f",
+    78061
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    130200
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    68290
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    72409
+   ]
+  }
+ },
+ {
+  "time": 1794898844221,
+  "duration": 407451.178,
+  "passed": 6,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    53961
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    62944
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    69790
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    47003
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    74845
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    50885
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "s",
+    346551
+   ]
+  }
+ },
+ {
+  "time": 1794899798102,
+  "duration": 101332.005,
+  "passed": 7,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 7,
+  "tests": {
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    81660
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    45586
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    56451
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    69481
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    36699
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    37327
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    77033
+   ]
+  }
+ },
+ {
+  "time": 1794987524047,
+  "duration": 432604.75800000003,
+  "passed": 12,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 2,
+  "total": 14,
+  "tests": {
+   "chromium::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "s",
+    341128
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    39342
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    47868
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    58887
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "s",
+    342614
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    39810
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    44112
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    26324
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    28249
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    52093
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    38729
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    46468
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    25460
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    18606
+   ]
+  }
+ },
+ {
+  "time": 1794988283072,
+  "duration": 434080.424,
+  "passed": 13,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 14,
+  "tests": {
+   "chromium::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    39122
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    36149
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    41001
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    32566
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    56150
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "s",
+    405340
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    56155
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    44268
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    31628
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    44107
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    34382
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    29267
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    16958
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    20950
+   ]
+  }
+ },
+ {
+  "time": 1797321130212,
+  "duration": 242269.59,
+  "passed": 13,
+  "failed": 0,
+  "flaky": 1,
+  "skipped": 0,
+  "total": 14,
+  "tests": {
+   "chromium::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    29621
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    27198
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    56400
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    40608
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    42853
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    77977
+   ],
+   "chromium::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "k",
+    40465
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::01. TC_Finance_ Verify Input VAT Code_V0": [
+    "p",
+    43587
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::02. TC_Finance_ Verify Input VAT code_V7": [
+    "p",
+    25010
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::03. TC_Finance_ Verify Input VAT code_V9": [
+    "p",
+    46567
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::04. TC_Finance_ Verify Input VAT Code_W1": [
+    "p",
+    38605
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::05. TC_Finance_ Verify Input VAT Code_W2": [
+    "p",
+    27165
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::07. TC_Finance_ Verify Input VAT Code_W6": [
+    "p",
+    16605
+   ],
+   "Google Chrome::tests/verify-input-vat-code.spec.ts::08. TC_Finance_ Verify Input VAT Code_W8": [
+    "p",
+    42207
+   ]
+  }
+ }
+]

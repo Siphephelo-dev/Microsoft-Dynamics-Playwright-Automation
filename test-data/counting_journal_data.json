@@ -1,0 +1,23 @@
+{
+    "_comment": "Counting Journal — create, generate lines, enter counts, submit via workflow.",
+    "journalName": "300ROCOUNT",
+    "site": "PA",
+    "warehouse": "NA100WHP2",
+    "warehouses": [
+        "NA100WHP1",
+        "NA100WHP1T",
+        "NA100WHP2",
+        "NA100WHP2T",
+        "NA200WBP1T",
+        "NA700ORP1T"
+    ],
+    "maxLines": 5,
+    "countedQuantities": [
+        10,
+        20,
+        15,
+        5,
+        8
+    ],
+    "workflowMessage": "Submitting counting journal for approval"
+}
