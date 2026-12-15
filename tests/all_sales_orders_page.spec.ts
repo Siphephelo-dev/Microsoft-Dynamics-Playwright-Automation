@@ -13,7 +13,7 @@ test.afterAll(() => {
 });
 
 test('All Sales Orders page loads and New button is visible', async ({ page }) => {
-  await page.goto('/?cmp=1200&mi=SalesTableListPage');
+  await page.goto(`/?cmp=${process.env.DEFAULT_COMPANY}&mi=SalesTableListPage`);
 
   await expect(page).toHaveTitle(/All sales orders/i, { timeout: 30000 });
   await expect(page.locator('span.formCaption', { hasText: 'All sales orders' })).toBeVisible();

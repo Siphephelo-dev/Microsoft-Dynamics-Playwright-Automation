@@ -66,7 +66,7 @@ test.describe('Sales Order: PARTS order end-to-end (Reservation, Item Availabili
 
     // ── 1 · Navigate to All Sales Orders ─────────────────────────────────────
     await test.step('Navigate to All Sales Orders', async () => {
-      await page.goto(`/?cmp=1200&mi=${sel.nav.ar.allSalesOrders}`);
+      await page.goto(`/?cmp=${process.env.DEFAULT_COMPANY}&mi=${sel.nav.ar.allSalesOrders}`);
       await expect(page).toHaveTitle(/All sales orders/i, { timeout: 30_000 });
       await expect(page.locator('span.formCaption', { hasText: 'All sales orders' })).toBeVisible();
     });

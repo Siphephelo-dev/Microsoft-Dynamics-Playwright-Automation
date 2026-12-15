@@ -19,7 +19,7 @@ class D365NavigationPage extends BasePage {
      * Navigate using a D365 direct URL with company + menu item parameters.
      *
      * @param {string} menuItemId   e.g. 'PurchTableListPage'
-     * @param {string} [company]    e.g. '1200' — defaults to BASE_URL company
+     * @param {string} [company]    e.g. '1000' — defaults to DEFAULT_COMPANY
      */
     async directUrl(menuItemId, company) {
         const base = process.env.BASE_URL;

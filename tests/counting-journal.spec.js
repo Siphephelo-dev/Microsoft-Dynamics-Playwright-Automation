@@ -35,7 +35,7 @@ test.describe('Counting Journal', () => {
         //  1. Navigate to Counting Journals
         // ══════════════════════════════════════════════════════════════════
 
-        await page.goto(`${BASE_URL}?cmp=1200&mi=InventJournalTableCount`);
+        await page.goto(`${BASE_URL}?cmp=${process.env.DEFAULT_COMPANY}&mi=InventJournalTableCount`);
         await page.waitForLoadState('networkidle');
 
         // ══════════════════════════════════════════════════════════════════
