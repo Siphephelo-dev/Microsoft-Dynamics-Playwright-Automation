@@ -34,7 +34,11 @@ jobs:
   test:
     name: Run D365 suite
     timeout-minutes: 180   # 5 specs x up to 10 min each x up to 3 retries, 1 worker
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, which Playwright 1.60 can't install browsers on.
+    # Move to ubuntu-latest again once Playwright lists 26.04 as supported.
+    runs-on: ubuntu-24.04
+    outputs:
+      has_report: ${{ steps.report.outputs.exists }}
     env:
       CI: true
       BASE_URL:         ${{ secrets.BASE_URL }}
@@ -47,9 +51,9 @@ jobs:
       # no-ops without it, so a broken primary selector fails loudly instead of being
       # silently patched over by an LLM guess, and CI runs stay free of per-run API spend.
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
@@ -66,7 +70,7 @@ jobs:
       #  - reporting-labs.history.json  -> trend chart + flaky-test detection
       #  - test-data/.warehouse-state.json -> counting-journal warehouse rotation
       - name: Restore run history
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: |
             reporting-labs.history.json
@@ -82,16 +86,24 @@ jobs:
 
       - name: Save run history
         if: ${{ !cancelled() }}
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: |
             reporting-labs.history.json
             test-data/.warehouse-state.json
           key: d365-history-${{ github.run_id }}
 
-      - name: Upload reporting-labs report
+      # Only true when the test step got far enough for reporting-labs to write a report.
+      - name: Check for report
+        id: report
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v4
+        run: |
+          if [ -f reporting-labs/index.html ]; then echo "exists=true" >> "$GITHUB_OUTPUT"
+          else echo "::warning::No reporting-labs report was generated (the run failed before tests started)."; echo "exists=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Upload reporting-labs report
+        if: ${{ !cancelled() && steps.report.outputs.exists == 'true' }}
+        uses: actions/upload-artifact@v7
         with:
           name: reporting-labs-report
           path: reporting-labs/
@@ -99,7 +111,7 @@ jobs:
 
       - name: Upload traces/screenshots/videos (failures only)
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-results
           path: test-results/
@@ -107,8 +119,8 @@ jobs:
           if-no-files-found: ignore
 
       - name: Package report for GitHub Pages
-        if: ${{ !cancelled() && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
-        uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() && steps.report.outputs.exists == 'true' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+        uses: actions/upload-pages-artifact@v5
         with:
           path: reporting-labs/
 
@@ -116,9 +128,9 @@ jobs:
     name: Publish report to GitHub Pages
     needs: test
     # Publish even when tests fail (that's when the report matters most),
-    # but only from the default branch.
-    if: ${{ !cancelled() && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
-    runs-on: ubuntu-latest
+    # but only from the default branch, and only if a report was actually generated.
+    if: ${{ !cancelled() && needs.test.outputs.has_report == 'true' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
@@ -128,4 +140,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
